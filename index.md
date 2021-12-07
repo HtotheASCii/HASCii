@@ -14,6 +14,15 @@ Schick mir eine Nachricht:
 
 
 
+[Telegram](https://telegram.me/ITGerDE)
+
+
+### Obligatorisches:
+
+[Impressum](https://itrk.legal/uAj.8V.pqL.html?imp=1)
+
+
+
 # Welcome to GitHub Pages
 
 You can use the [editor on GitHub](https://github.com/itgerde/hascii/edit/gh-pages/index.md) to maintain and preview the content for your website in Markdown files.
