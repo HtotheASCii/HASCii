@@ -33,8 +33,3 @@ Diese Webseite wurde mit Jakyll kostenlos erstellt. Auch hier einen dicken Dank 
 
 [Threema](https://threema.ch/de)
 Verschlüsselte Kommunikation für kleines Geld.
-
-### Obligatorisches:
-[Impressum](https://itrk.legal/uAj.8V.pqL.html?imp=1) | [Datenschutz](https://itrk.legal/uAj.8V.pqL.html)
-
-_END_
